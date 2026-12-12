@@ -1,0 +1,102 @@
+{
+  "name": "error_patterns",
+  "version": "1.0.1",
+  "framework": "sklearn",
+  "estimator": "Pipeline",
+  "features": [
+    "error_keyword_count",
+    "sql_signature",
+    "trace_signature",
+    "auth_signature",
+    "validation_signature",
+    "status_code",
+    "body_len_log"
+  ],
+  "classes": [
+    "authorization",
+    "none",
+    "server_fault",
+    "sqli_syntax",
+    "stack_trace",
+    "validation"
+  ],
+  "metrics": {
+    "accuracy": 0.984,
+    "precision_macro": 0.9876,
+    "recall_macro": 0.9849,
+    "f1_macro": 0.9858,
+    "confusion_matrix": [
+      [
+        186,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        179,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        210,
+        0,
+        17,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        152,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        259,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        244
+      ]
+    ],
+    "per_class_f1": {
+      "authorization": 0.9947,
+      "none": 1.0,
+      "server_fault": 0.9611,
+      "sqli_syntax": 0.9967,
+      "stack_trace": 0.9664,
+      "validation": 0.9959
+    },
+    "feature_importance": {
+      "error_keyword_count": 0.0,
+      "sql_signature": -0.0,
+      "trace_signature": -0.0,
+      "auth_signature": -0.0,
+      "validation_signature": -0.0,
+      "status_code": 0.0,
+      "body_len_log": 0.0
+    }
+  },
+  "seed": 42,
+  "dataset": "seeded synthetic baseline (see ai/ml/synthetic_data.py)",
+  "dataset_kind": "synthetic",
+  "trained_at": "2026-12-12T17:30:09.505611+00:00",
+  "notes": "Baseline model for triage only. The deterministic validation engine is authoritative; ML output alone never confirms a vulnerability.",
+  "onnx": "model.onnx"
+}

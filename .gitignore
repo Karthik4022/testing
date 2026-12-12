@@ -1,0 +1,54 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- virtual envs ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- test / tooling caches ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ---- local runtime data (regenerated on first run) ----
+instance/
+*.db
+*.db-wal
+*.db-shm
+reports/
+artifacts/
+logs/
+*.log
+
+# ---- secrets / local config ----
+.env
+.env.local
+!.env.example
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# ---- node (only used for optional tooling) ----
+node_modules/
+package-lock.json
+
+# NOTE: ai/models/** is intentionally committed (736 KB of ONNX/joblib artifacts)
+# so inference works out of the box on a clean clone without a training run.
