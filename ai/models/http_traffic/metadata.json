@@ -1,0 +1,79 @@
+{
+  "name": "http_traffic",
+  "version": "1.0.1",
+  "framework": "sklearn",
+  "estimator": "Pipeline",
+  "features": [
+    "method_code",
+    "status_code",
+    "path_depth",
+    "query_len",
+    "param_count",
+    "body_len_log",
+    "header_count",
+    "content_type_json",
+    "has_authorization_header",
+    "has_cookie",
+    "user_agent_len",
+    "special_char_ratio",
+    "entropy_path",
+    "uppercase_ratio",
+    "digit_ratio",
+    "has_encoded_chars",
+    "dot_segments",
+    "query_keyword_score",
+    "header_suspicion_score",
+    "time_since_prev_log"
+  ],
+  "classes": [
+    "benign",
+    "suspicious"
+  ],
+  "metrics": {
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "confusion_matrix": [
+      [
+        1303,
+        0
+      ],
+      [
+        0,
+        697
+      ]
+    ],
+    "roc_auc": 1.0,
+    "cv_f1_macro_mean": 1.0,
+    "cv_f1_macro_std": 0.0,
+    "feature_importance": {
+      "dot_segments": 0.27758,
+      "query_keyword_score": 0.24787,
+      "query_len": 0.13902,
+      "special_char_ratio": 0.13114,
+      "param_count": 0.07475,
+      "entropy_path": 0.05794,
+      "user_agent_len": 0.02583,
+      "path_depth": 0.02342,
+      "digit_ratio": 0.0098,
+      "body_len_log": 0.00716,
+      "has_encoded_chars": 0.00485,
+      "status_code": 0.00035,
+      "uppercase_ratio": 0.00012,
+      "time_since_prev_log": 0.0001,
+      "header_count": 3e-05,
+      "has_cookie": 2e-05,
+      "content_type_json": 1e-05,
+      "has_authorization_header": 1e-05,
+      "method_code": 0.0,
+      "header_suspicion_score": 0.0
+    }
+  },
+  "seed": 42,
+  "dataset": "seeded synthetic baseline (see ai/ml/synthetic_data.py)",
+  "dataset_kind": "synthetic",
+  "trained_at": "2026-12-12T17:30:09.161837+00:00",
+  "notes": "Baseline model for triage only. The deterministic validation engine is authoritative; ML output alone never confirms a vulnerability.",
+  "onnx": "model.onnx"
+}

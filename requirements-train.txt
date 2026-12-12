@@ -1,0 +1,4 @@
+# Extra dependencies for Kaggle/offline model training only (never needed at runtime)
+matplotlib==3.9.2
+seaborn==0.13.2
+kagglehub==0.3.4

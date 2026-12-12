@@ -1,0 +1,49 @@
+{
+  "name": "error_signature_net",
+  "type": "mlp",
+  "features": [
+    "error_keyword_count",
+    "sql_signature",
+    "trace_signature",
+    "auth_signature",
+    "validation_signature",
+    "status_code",
+    "body_len_log"
+  ],
+  "classes": [
+    "authorization",
+    "none",
+    "server_fault",
+    "sqli_syntax",
+    "stack_trace",
+    "validation"
+  ],
+  "scaler": {
+    "mean": [
+      11.053250312805176,
+      0.14374999701976776,
+      0.24924999475479126,
+      0.18725000321865082,
+      0.26524999737739563,
+      426.16375732421875,
+      7.313622951507568
+    ],
+    "std": [
+      7.2648420333862305,
+      0.3508370518684387,
+      0.43257981538772583,
+      0.39011305570602417,
+      0.4414672553539276,
+      102.73490905761719,
+      1.663408875465393
+    ]
+  },
+  "metrics": {
+    "accuracy": 0.9762,
+    "final_loss": 0.096745
+  },
+  "trained_at": "2026-12-12T17:30:52.852465+00:00",
+  "dataset": "seeded synthetic error patterns",
+  "onnx": "error_net.onnx",
+  "limitations": "Synthetic training data; per-class confidence varies."
+}
